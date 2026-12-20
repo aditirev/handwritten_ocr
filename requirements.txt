@@ -1,0 +1,9 @@
+﻿Flask>=2.0
+numpy
+opencv-python
+matplotlib
+scikit-learn
+pandas
+Pillow
+tensorflow>=2.10
+openpyxl

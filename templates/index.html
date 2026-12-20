@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Handwritten OCR — Upload</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Handwritten Text to Excel</h1>
+      <p class="subtitle">Upload or use camera to capture handwritten digits — convert to text & export to Excel.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="uploader">
+      <div class="left">
+        <div id="previewBox" class="preview-box">
+          <img id="previewImg" src="/static/img/placeholder.png" alt="preview" />
+        </div>
+      </div>
+
+      <div class="right">
+        <label class="btn primary">
+          <input id="fileInput" type="file" accept="image/*" />
+          Upload from device
+        </label>
+
+        <button id="cameraBtn" class="btn secondary">Use Camera</button>
+        <button id="clearBtn" class="btn danger">Clear Image</button>
+
+        <div class="feedback">
+          <div id="status">No image loaded</div>
+          <div id="result"></div>
+        </div>
+
+        <div class="actions">
+          <button id="predictBtn" class="btn action">Recognize Text</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="output">
+      <h3>Converted Text</h3>
+      <textarea id="converted" readonly rows="6"></textarea>
+      <a id="downloadBtn" class="btn download" href="#">Download Excel</a>
+    </section>
+
+    <footer class="footer">
+      <small>Handwritten OCR • Local demo</small>
+    </footer>
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

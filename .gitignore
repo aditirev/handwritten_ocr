@@ -1,0 +1,70 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Old Git backup
+handwritten_ocr_git_backup/
+
+# Datasets
+data/
+datasets/
+mnist_with_lines/
+realistic_digits/
+realistic_digits_with_lines/
+
+# Generated/debugging images
+misclassified_images/
+failed_crops/
+debug_out/
+outputs/
+uploads/
+test_images/
+
+# Model files - review before including
+models/
+*.h5
+*.keras
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+
+# Generated results
+*.xlsx
+*.xls
+*.csv
+
+# NumPy datasets
+*.npy
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+src/handwritten_ocr.code-workspace
